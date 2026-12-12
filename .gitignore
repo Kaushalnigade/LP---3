@@ -1,0 +1,19 @@
+# C++ compiled files
+*.exe
+*.out
+*.o
+*.obj
+a.out
+
+# Python files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Environment files
+.env
+
+# VS Code
+.vscode/
