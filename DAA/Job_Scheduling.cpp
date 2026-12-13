@@ -1,5 +1,7 @@
+
 #include <iostream>
 #include <algorithm>
+#include <vector>
 using namespace std;
 
 struct Job
@@ -18,11 +20,8 @@ void jobschedule(Job arr[], int n)
 {
     sort(arr, arr + n, compare);
 
-    int result[n];
-    bool slot[n];
-
-    for(int i = 0; i < n; i++)
-        slot[i] = false;
+    vector<int> result(n);
+    vector<bool> slot(n, false);
 
     for(int i = 0; i < n; i++)
     {
@@ -38,9 +37,18 @@ void jobschedule(Job arr[], int n)
         }
     }
 
+    int totalProfit = 0;
+
     for(int i = 0; i < n; i++)
+    {
         if(slot[i])
+        {
             cout << arr[result[i]].id << " ";
+            totalProfit += arr[result[i]].profit;
+        }
+    }
+
+    cout << "\nMaximum Profit = " << totalProfit;
 }
 
 int main()
@@ -55,9 +63,12 @@ int main()
 
     int n = 5;
 
-    cout << "maximum profit sequence of jobs is-->";
+    cout << "Maximum profit sequence of jobs: ";
     jobschedule(arr, n);
+
+    return 0;
 }
+
 
 
 
