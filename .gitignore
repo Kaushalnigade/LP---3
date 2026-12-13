@@ -16,4 +16,4 @@ venv/
 .env
 
 # VS Code
-.vscode/
+.vscode/git status
