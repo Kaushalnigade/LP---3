@@ -1,0 +1,404 @@
+# **Blockchain Technology – Quick Viva Revision Notes**
+
+Since you have already studied Blockchain Technology for your theory exam, these notes are specifically prepared for your **SPPU practical viva**. Every topic is explained in simple English in one or two lines so that you can quickly revise all six units and answer confidently.
+
+# **Unit 1 – Cryptography**
+
+| Topic                       | Quick viva answer                                                                                         |
+| --------------------------- | --------------------------------------------------------------------------------------------------------- |
+| Cryptography                | Technique of protecting information using mathematical algorithms.                                        |
+| Plaintext                   | Original readable message before encryption.                                                              |
+| Ciphertext                  | Unreadable message obtained after encryption.                                                             |
+| Encryption                  | Process of converting plaintext into ciphertext.                                                          |
+| Decryption                  | Process of converting ciphertext back into plaintext.                                                     |
+| Symmetric Key Cryptography  | Uses the same secret key for encryption and decryption. Example: AES, DES.                                |
+| Asymmetric Key Cryptography | Uses two different keys: public key and private key. Example: RSA, ECC.                                   |
+| Public Key                  | A key that can be shared publicly.                                                                        |
+| Private Key                 | A secret key known only to its owner.                                                                     |
+| ECC                         | Elliptic Curve Cryptography uses elliptic curve mathematics to provide strong security with smaller keys. |
+| Cryptographic Hash Function | Converts input data of any size into a fixed-length hash value.                                           |
+| SHA-256                     | Secure Hash Algorithm that generates a 256-bit hash value.                                                |
+| Digital Signature           | Verifies the authenticity, integrity and origin of a digital message.                                     |
+| DSA                         | Digital Signature Algorithm uses a private key for signing and a public key for verification.             |
+| Merkle Tree                 | A tree of hashes used to verify transactions efficiently.                                                 |
+| Merkle Root                 | The topmost hash of a Merkle tree that represents all its transactions.                                   |
+| Avalanche Effect            | A small change in input produces a significantly different hash value.                                    |
+
+**Symmetric vs Asymmetric Cryptography**
+
+| Symmetric            | Asymmetric                     |
+| -------------------- | ------------------------------ |
+| Single key           | Two keys                       |
+| Faster               | Comparatively slower           |
+| Key sharing required | Private key need not be shared |
+| AES, DES             | RSA, ECC                       |
+
+**Merkle Tree structure:**
+
+Transaction hashes are combined repeatedly to generate a single Merkle root.
+
+**Remember:** Encryption provides confidentiality, hashing provides integrity, and digital signatures provide authentication, integrity and non-repudiation.
+
+# **Unit 2 – Introduction to Blockchain**
+
+| Topic                              | Quick viva answer                                                                                   |
+| ---------------------------------- | --------------------------------------------------------------------------------------------------- |
+| Blockchain                         | A distributed digital ledger that stores records in cryptographically linked blocks.                |
+| History of Blockchain              | Bitcoin was introduced by Satoshi Nakamoto in 2008 and launched in 2009.                            |
+| Block                              | A collection of records containing data and other information, including the previous block's hash. |
+| Genesis Block                      | The first block of a blockchain.                                                                    |
+| Node                               | A computer participating in the blockchain network.                                                 |
+| Distributed Ledger                 | A ledger shared and maintained across multiple network nodes.                                       |
+| Centralized System                 | A system controlled by a single central authority.                                                  |
+| Decentralized System               | A system where control is distributed among multiple participants.                                  |
+| Peer-to-Peer Network               | A network where nodes communicate directly with each other.                                         |
+| Immutability                       | The property that makes confirmed blockchain records difficult to modify.                           |
+| Transparency                       | Authorized participants can verify ledger records.                                                  |
+| Importance of Blockchain           | Provides security, transparency, traceability and reduced dependence on intermediaries.             |
+| Limitations of Centralized Systems | Single point of failure, lack of transparency and dependence on central authority.                  |
+| Blockchain Adoption                | Blockchain is used in finance, healthcare, supply chains, government and other industries.          |
+
+**How blocks are connected:**
+
+Genesis
+
+Initial record
+
+Previous hash000000
+
+Block hash7e0021
+
+Block 1
+
+Alice pays Bob 4 coins
+
+Previous hash7e0021
+
+Block hash6b70c5
+
+Block 2
+
+Bob pays Chen 2 coins
+
+Previous hash6b70c5
+
+Block hash4cfc45
+
+Block 3
+
+Chen pays Dana 1 coins
+
+Previous hash4cfc45
+
+Block hashec81b9
+
+Every stored hash matches: the chain is valid.
+
+Tampered block
+
+—123
+
+Give feedback
+
+### **Five layers of blockchain**
+
+1\. Application Layer
+
+User applications, wallets and DApps
+
+2\. Execution Layer
+
+Executes transactions and smart contracts
+
+3\. Semantic Layer
+
+Defines rules, meaning and validity of data
+
+4\. Propagation Layer
+
+Broadcasts transactions and blocks
+
+5\. Consensus Layer
+
+Helps nodes agree on the ledger state
+
+### **Centralized vs Decentralized System**
+
+**Centralized**
+
+Single controlling authority
+
+**Decentralized**
+
+Distributed control among nodes
+
+# **Unit 3 – Blockchain Platforms and Consensus**
+
+### **Types of blockchain**
+
+| Topic                     | Quick viva answer                                                                        |
+| ------------------------- | ---------------------------------------------------------------------------------------- |
+| Public Blockchain         | Anyone can join and participate in the network according to its rules. Example: Bitcoin. |
+| Private Blockchain        | A blockchain controlled by a single organization with restricted access.                 |
+| Consortium Blockchain     | A blockchain jointly controlled by multiple organizations.                               |
+| Permissioned Blockchain   | Only authorized participants can perform restricted network operations.                  |
+| Permissionless Blockchain | Participants can join without approval from a central authority.                         |
+
+### **Blockchain platforms**
+
+| Platform    | Quick viva answer                                                                                                       |
+| ----------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Bitcoin     | A decentralized cryptocurrency network mainly used for digital payments.                                                |
+| Ethereum    | A blockchain platform that supports smart contracts and decentralized applications.                                     |
+| Hyperledger | An open-source ecosystem of technologies for enterprise distributed ledgers.                                            |
+| IOTA        | A distributed ledger technology designed with IoT applications in mind, historically known for its Tangle architecture. |
+| Tangle      | A Directed Acyclic Graph (DAG) based ledger architecture associated with earlier IOTA designs.                          |
+| Corda       | A permissioned distributed ledger platform designed for business transactions.                                          |
+| R3          | An enterprise technology company that developed Corda.                                                                  |
+
+### **Consensus in blockchain**
+
+| Topic                      | Quick viva answer                                                                                                |
+| -------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| Consensus                  | The process through which network nodes agree on a valid ledger state.                                           |
+| Consensus Approach         | A method used by distributed nodes to reach agreement without relying on a single authority.                     |
+| Consensus Elements         | Agreement, validity, integrity, termination and fault tolerance.                                                 |
+| Consensus Algorithm        | A set of rules used to achieve agreement among network participants.                                             |
+| Mining                     | The process of competing to create valid blocks in Proof of Work systems.                                        |
+| Miner                      | A participant who performs computational work to create blocks in PoW.                                           |
+| Validator                  | A participant responsible for validating or proposing blocks according to protocol rules.                        |
+| Nonce                      | A value changed by miners to obtain a hash satisfying the required difficulty.                                   |
+| Byzantine Generals Problem | The problem of achieving agreement when some participants may be dishonest or faulty.                            |
+| Byzantine Fault Tolerance  | Ability of a distributed system to reach agreement despite certain malicious or faulty nodes.                    |
+| 51% Attack                 | An attack where majority control of mining power or relevant consensus resources can undermine network security. |
+
+### **Consensus algorithms**
+
+| Algorithm                    | Working in one line                                                                                            |
+| ---------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| Proof of Work (PoW)          | Miners compete using computational power to solve a hash puzzle.                                               |
+| Proof of Stake (PoS)         | Validators are selected according to staked cryptocurrency and protocol rules.                                 |
+| Proof of Elapsed Time (PoET) | A participant with the shortest randomly assigned trusted waiting time gets the opportunity to create a block. |
+| Proof of Activity (PoA)      | Combines Proof of Work and Proof of Stake mechanisms.                                                          |
+| Proof of Burn (PoB)          | Participants permanently destroy coins to obtain consensus participation rights.                               |
+
+**Easy trick to remember consensus algorithms**
+
+**PoW** — Computational work
+
+**PoS** — Stake coins
+
+**PoET** — Wait for time
+
+**PoA** — Work + Stake
+
+**PoB** — Burn coins
+
+**Important viva point:** Bitcoin uses Proof of Work, whereas Ethereum currently uses Proof of Stake.
+
+# **Unit 4 – Cryptocurrency**
+
+### **Cryptocurrency basics**
+
+| Topic                      | Quick viva answer                                                                              |
+| -------------------------- | ---------------------------------------------------------------------------------------------- |
+| Cryptocurrency             | A digital asset secured using cryptography.                                                    |
+| Bitcoin                    | The first widely successful decentralized cryptocurrency.                                      |
+| BTC                        | The currency symbol of Bitcoin.                                                                |
+| Ether (ETH)                | The native cryptocurrency of the Ethereum network.                                             |
+| Altcoin                    | Any cryptocurrency other than Bitcoin.                                                         |
+| Stablecoin                 | A cryptocurrency designed to maintain a stable value relative to another asset. Example: USDT. |
+| Coin                       | A cryptocurrency having its own native blockchain.                                             |
+| Token                      | A digital asset generally created on an existing blockchain.                                   |
+| NFT                        | A Non-Fungible Token representing a unique digital or physical asset.                          |
+| Cryptocurrency Transaction | Transfer of cryptocurrency between blockchain addresses.                                       |
+| Double Spending            | An attempt to spend the same digital currency more than once.                                  |
+| Transaction Fee            | A fee paid for processing a blockchain transaction.                                            |
+| Cryptocurrency Exchange    | A platform used to buy, sell and trade cryptocurrencies.                                       |
+| Cryptocurrency Usage       | Used for payments, money transfers, trading, DeFi and digital asset ownership.                 |
+| Fiat Currency              | Government-issued currency such as INR, USD and EUR.                                           |
+| Bitcoin Supply             | Bitcoin has a maximum supply of 21 million BTC.                                                |
+| Bitcoin Halving            | An event that reduces the Bitcoin block subsidy by half approximately every four years.        |
+
+### **Cryptocurrency wallets**
+
+| Topic                | Quick viva answer                                                                      |
+| -------------------- | -------------------------------------------------------------------------------------- |
+| Crypto Wallet        | A tool that manages cryptographic keys and allows users to access blockchain assets.   |
+| Wallet Address       | A public identifier used to receive cryptocurrency.                                    |
+| Hot Wallet           | A wallet connected to the internet.                                                    |
+| Cold Wallet          | A wallet that keeps private keys offline for better security.                          |
+| Custodial Wallet     | A third party controls the user's private keys.                                        |
+| Non-Custodial Wallet | The user controls their own private keys.                                              |
+| Seed Phrase          | A group of words used to recover a cryptocurrency wallet.                              |
+| MetaMask             | A non-custodial crypto wallet commonly used with Ethereum and EVM-compatible networks. |
+| Coinbase             | A cryptocurrency exchange that also offers wallet products.                            |
+| Binance              | A cryptocurrency exchange that also provides cryptocurrency wallet services.           |
+
+**Important viva point:** A crypto wallet does not physically store cryptocurrency; it manages the keys used to access cryptocurrency recorded on the blockchain.
+
+# **Unit 5 – Ethereum and Smart Contracts**
+
+### **Ethereum basics**
+
+| Topic               | Quick viva answer                                                                        |
+| ------------------- | ---------------------------------------------------------------------------------------- |
+| Ethereum            | A decentralized blockchain platform used to execute smart contracts and DApps.           |
+| Founder of Ethereum | Vitalik Buterin is one of the co-founders of Ethereum.                                   |
+| Ether               | The native cryptocurrency used on Ethereum.                                              |
+| EVM                 | Ethereum Virtual Machine is the execution environment that runs smart contract bytecode. |
+| Gas                 | A unit that measures computational work on Ethereum.                                     |
+| Gas Fee             | The amount paid in ETH to execute transactions or smart contracts.                       |
+| Gas Limit           | The maximum amount of gas allowed for a transaction.                                     |
+| Wei                 | The smallest denomination of Ether; 1 ETH = 10¹⁸ Wei.                                    |
+| DApp                | A decentralized application that uses blockchain-based smart contracts or services.      |
+| EOA                 | Externally Owned Account controlled by a private key.                                    |
+| Contract Account    | An Ethereum account controlled by smart contract code.                                   |
+
+### **Types of Ethereum networks**
+
+| Network         | Quick viva answer                                                          |
+| --------------- | -------------------------------------------------------------------------- |
+| Mainnet         | The actual production Ethereum network where real ETH is used.             |
+| Testnet         | A network used to test applications using test ETH.                        |
+| Private Network | A restricted Ethereum network created for specific users or organizations. |
+| Local Network   | A blockchain running locally for development and testing.                  |
+| Sepolia         | An Ethereum test network commonly used for application development.        |
+| Ganache         | A local Ethereum blockchain development and testing tool.                  |
+
+### **Smart contracts**
+
+| Topic                      | Quick viva answer                                                                               |
+| -------------------------- | ----------------------------------------------------------------------------------------------- |
+| Smart Contract             | A program stored on a blockchain that executes predefined rules when invoked.                   |
+| Purpose of Smart Contract  | To automate agreements and transactions without unnecessary intermediaries.                     |
+| Smart Legal Contract       | A smart contract used to implement or support legally enforceable agreements.                   |
+| DAO                        | Decentralized Autonomous Organization governed using smart contracts and participant decisions. |
+| Application Logic Contract | A smart contract that implements the business logic of a decentralized application.             |
+| Solidity                   | A high-level programming language used to develop Ethereum smart contracts.                     |
+| Remix IDE                  | A browser-based tool used to write, compile, deploy and test Solidity smart contracts.          |
+| Compiler                   | Converts Solidity source code into EVM-compatible bytecode.                                     |
+| Bytecode                   | Machine-readable instructions executed by the EVM.                                              |
+| ABI                        | Application Binary Interface defines how applications interact with smart contract functions.   |
+| Deployment                 | Publishing compiled smart contract code to the blockchain through a transaction.                |
+| Constructor                | A special function executed once during contract creation.                                      |
+| State Variable             | A variable whose value is stored persistently in the contract's blockchain state.               |
+| `require()`                | Checks a condition and reverts execution if the condition is false.                             |
+| `msg.sender`               | Address of the immediate caller of a smart contract function.                                   |
+| `payable`                  | A Solidity keyword allowing a function or address to receive Ether.                             |
+| `view`                     | A function modifier that allows reading but not modifying blockchain state.                     |
+| `pure`                     | A function modifier that prevents reading or modifying blockchain state.                        |
+
+### **Smart contract deployment process**
+
+Write smart contract using Solidity
+
+Compile using Solidity compiler
+
+Generate bytecode and ABI
+
+Connect wallet and select network
+
+Deploy smart contract
+
+Obtain contract address
+
+Interact with smart contract
+
+### **Swarm and Whisper**
+
+| Topic              | Quick viva answer                                                                  |
+| ------------------ | ---------------------------------------------------------------------------------- |
+| Swarm              | A decentralized storage and content distribution platform.                         |
+| Purpose of Swarm   | To store and distribute files without depending on a central server.               |
+| Whisper            | A historical Ethereum ecosystem protocol for decentralized peer-to-peer messaging. |
+| Purpose of Whisper | To enable secure communication between distributed network participants.           |
+
+**Remember:** Ethereum handles computation, Swarm handles storage, and Whisper was designed for communication.
+
+# **Unit 6 – Blockchain Applications**
+
+| Application              | Quick viva answer                                                                      |
+| ------------------------ | -------------------------------------------------------------------------------------- |
+| Retail                   | Tracks products, verifies authenticity and improves supply chain transparency.         |
+| Banking                  | Enables secure transactions, settlement and cross-border payments.                     |
+| Financial Services       | Supports digital assets, automated settlements, lending and financial agreements.      |
+| Government Sector        | Supports transparent public records, land registration and digital identity.           |
+| Healthcare               | Helps verify medical records and manage secure data-sharing permissions.               |
+| Internet of Things (IoT) | Enables trusted communication and verification of data generated by connected devices. |
+| Energy and Utilities     | Supports peer-to-peer energy trading and transparent energy consumption records.       |
+| Supply Chain Management  | Tracks products from manufacturers to customers.                                       |
+| Education                | Helps verify academic certificates and qualifications.                                 |
+| Insurance                | Automates claim processing using smart contracts.                                      |
+| Real Estate              | Helps maintain property ownership records and automate agreements.                     |
+| Digital Identity         | Enables verifiable digital identity credentials.                                       |
+| E-Voting                 | Can provide auditable voting records, although privacy and security remain challenges. |
+
+### **Blockchain integration with other domains**
+
+| Integration                  | Quick viva answer                                                                         |
+| ---------------------------- | ----------------------------------------------------------------------------------------- |
+| Blockchain + AI              | Blockchain provides verifiable data records while AI analyzes data and makes predictions. |
+| Blockchain + ML              | Helps maintain data integrity and track the origin of machine learning datasets.          |
+| Blockchain + IoT             | Provides trusted records of device-generated data and transactions.                       |
+| Blockchain + Cloud Computing | Combines scalable cloud services with blockchain-based verification.                      |
+| Blockchain + Big Data        | Helps verify data integrity, ownership and provenance.                                    |
+| Blockchain + Cybersecurity   | Provides tamper-resistant records, authentication and decentralized trust.                |
+
+### **Limitations of blockchain**
+
+| Limitation         | Explanation                                                                              |
+| ------------------ | ---------------------------------------------------------------------------------------- |
+| Scalability        | Some blockchain networks process fewer transactions per second than centralized systems. |
+| Energy Consumption | Proof of Work can consume significant electrical energy.                                 |
+| Storage            | Ledger size increases as new records are added.                                          |
+| Privacy            | Public blockchain records may expose transaction information.                            |
+| Regulation         | Legal and regulatory requirements differ across countries.                               |
+| Immutability       | Incorrect confirmed records can be difficult to modify.                                  |
+| Interoperability   | Communication between different blockchain networks can be difficult.                    |
+
+# **Most Important Viva Questions – Rapid Fire**
+
+Revise these questions just before entering the practical lab.
+
+Viva flashcards
+
+2 / 26
+
+QUESTION 2
+
+## **Who introduced Bitcoin?**
+
+Try answering aloud before revealing.
+
+Reveal answer
+
+&#x20;Previous
+
+Next&#x20;
+
+6 of 26 questions mastered
+
+# **Last-minute revision plan**
+
+As you also have DAA and ML implementations to prepare, spend around **45 minutes on Blockchain viva revision**.
+
+| Time       | Topics                                |
+| ---------- | ------------------------------------- |
+| 5 minutes  | Unit 1 – Cryptography                 |
+| 5 minutes  | Unit 2 – Blockchain basics and layers |
+| 10 minutes | Unit 3 – Platforms and consensus      |
+| 5 minutes  | Unit 4 – Cryptocurrency and wallets   |
+| 10 minutes | Unit 5 – Ethereum and smart contracts |
+| 5 minutes  | Unit 6 – Applications                 |
+| 5 minutes  | Rapid-fire viva questions             |
+
+**Highest priority topics:** SHA-256, Merkle Tree, symmetric vs asymmetric cryptography, blockchain layers, types of blockchain, PoW vs PoS, Byzantine Generals Problem, Bitcoin vs Ethereum, MetaMask, EVM, gas, Solidity, smart contracts, Swarm and Whisper.
+
+For tomorrow's viva, try to answer every question using **definition + working or purpose + one example** wherever possible. You do not need to explain the entire theory unless the examiner asks a follow-up question.
+
+If you want, I can:
+
+- Get 1-line definitions for DAA topics
+- Summarize ML topics for the combined practical
+- Generate quick Blockchain viva answers
