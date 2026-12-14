@@ -1,0 +1,85 @@
+Experiment No. 1 – Installation of MetaMask
+
+Aim: To install the MetaMask browser extension and create a cryptocurrency wallet.
+Procedure
+
+Step 1: Open Chrome Web Store
+- Open the Google Chrome browser.
+- Go to the Chrome Web Store.
+- Open the Extensions section.
+
+Step 2: Search for MetaMask
+- Click on the search bar.
+- Type MetaMask and search for it.
+- Select the MetaMask extension from the search results.
+
+Step 3: Verify the MetaMask extension
+- Check the number of downloads and users of the extension.
+- Verify that the extension is legitimate.
+- Check that the official publisher is metamask.io.
+
+Step 4: Install MetaMask
+- Open the MetaMask extension page.
+- Click on the Add to Chrome button.
+- Click on Add Extension if a confirmation window appears.
+- Wait until the installation is completed.
+
+Step 5: Get started with MetaMask
+- After successful installation, the Welcome to MetaMask page will be displayed.
+- Click on the Get Started button.
+
+Step 6: Create a new wallet
+Two options will be displayed:
+- Import Wallet: Used when the user already has a wallet and its Secret Recovery Phrase.
+- Create a Wallet: Used when the user wants to create a new wallet.
+Click on Create a Wallet.
+
+Step 7: Accept or reject data collection
+- MetaMask asks for permission to collect usage data to improve its services.
+- Click on I Agree to allow data collection.
+- Alternatively, click on No Thanks to reject data collection.
+- The wallet can be created using either option.
+
+Step 8: Create a password
+- Enter a new password of at least eight characters.
+- Re-enter the password in the Confirm Password field.
+- Accept the Terms of Use.
+- Click on the Create button.
+
+This password is used to unlock the MetaMask wallet.
+Step 9: Reveal the Secret Recovery Phrase
+- The Secret Recovery Phrase page will be displayed.
+- Click on the dark area labelled Click here to reveal secret words.
+- MetaMask will display the Secret Recovery Phrase.
+
+Step 10: Store the Secret Recovery Phrase
+- Write down the Secret Recovery Phrase in the correct sequence on a piece of paper.
+- Store it in a safe and secure location.
+- Do not share the recovery phrase with anyone.
+- It is used to recover the wallet if access is lost.
+- Click on the Next button.
+
+Step 11: Verify the Secret Recovery Phrase
+- MetaMask will ask you to confirm the Secret Recovery Phrase.
+- Select the words in the same sequence as originally displayed.
+- If the sequence is correct, the Confirm button will become active.
+
+Step 12: Confirm wallet creation
+- Click on the Confirm button.
+- A Congratulations page will be displayed.
+- Click on the All Done button.
+- The MetaMask wallet has now been successfully created.
+
+Step 13: View wallet balance and account address
+- The MetaMask wallet dashboard will be displayed.
+- The default account will be named Account 1.
+- Initially, the wallet balance will be 0 ETH.
+- Click on the Account 1 address area to copy the public wallet address.
+
+Step 14: Access MetaMask from the browser
+- Click on the MetaMask fox-face icon in the upper-right corner of the Chrome browser.
+- If the icon is not visible, click on the puzzle-shaped Extensions icon.
+- Select MetaMask to open the wallet.
+- You can also pin MetaMask for easy access.
+
+Result: MetaMask was successfully installed, and a new cryptocurrency wallet was created.

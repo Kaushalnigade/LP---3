@@ -1,0 +1,90 @@
+Experiment No. 2 – Performing Transactions Using MetaMask
+
+Aim: To perform a cryptocurrency transaction between two MetaMask accounts and track the transaction using Etherscan.
+Procedure
+
+Step 1: Check the receiver's account balance
+- Open the MetaMask extension.
+- Log in using your wallet password.
+- Select the Ropsten Test Network, as shown in the PDF.
+- Open Account 1.
+- Check the available balance before performing the transaction.
+- Initially, Account 1 has 0 RopstenETH.
+
+Step 2: Check the sender's account balance
+- Switch to Account 2, named eppa in the PDF.
+- Check the available balance before performing the transaction.
+- Initially, Account 2 has 1 RopstenETH.
+- Click on the Send button to initiate the transaction.
+Account	Purpose	Initial balance
+Account 1	Receiver	0 RopstenETH
+Account 2 (eppa)	Sender	1 RopstenETH
+
+Step 3: Enter the receiver's public address
+- Copy the public wallet address of Account 1.
+- Switch back to Account 2.
+- Click on the Send button.
+- Paste the public wallet address of Account 1 into the Send To field.
+- Verify the receiver's address.
+
+Step 4: Enter the transaction amount
+- Select RopstenETH under the Asset section.
+- Check the available balance.
+- Enter the amount of ETH that you want to transfer.
+- Verify the following details:
+  - Receiver's address
+  - Selected asset
+  - Transaction amount
+- Click on the Next button.
+
+Step 5: Confirm the transaction
+- The transaction confirmation page will be displayed.
+- Check the sender's and receiver's details.
+- Check the transaction amount.
+- Check the estimated gas fee.
+Gas fee: The fee required to process a transaction on the Ethereum blockchain.
+
+- Click on the Confirm button to initiate the transaction.
+
+Step 6: Check the transaction status
+- Open the Activity tab in MetaMask.
+- Initially, the transaction status will be displayed as Pending.
+- Wait until the transaction is processed and confirmed by the blockchain network.
+
+Step 7: Verify the successful transaction
+- Once the transaction is completed, check the transaction status.
+- Check the updated balance of Account 2.
+- Switch to Account 1.
+- Verify that Account 1 has received ETH.
+- The sender's balance will decrease by the transferred amount and the applicable transaction fee.
+
+Step 8: Track the transaction using Etherscan
+- Open the Activity tab in MetaMask.
+- Select the completed transaction.
+- Open the transaction in Etherscan using the transaction link or transaction hash.
+- The transaction details will be displayed.
+
+The following information can be viewed on Etherscan:
+Transaction Hash
+
+Transaction Status
+
+Block Number
+
+Timestamp
+
+Sender's Address (From)
+
+Receiver's Address (To)
+
+Transaction Value
+
+Transaction Fee
+
+Gas Price
+
+Transaction Type
+
+- Verify that the transaction status is Success.
+
+Result: A cryptocurrency transaction between two MetaMask accounts was successfully performed and tracked using Etherscan.
